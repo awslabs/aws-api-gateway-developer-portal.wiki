@@ -1,4 +1,3 @@
-## Customization
 After deployment, you can overwrite certain files in the S3 bucket to update images, styling and the content of specific pages. All customizations live in the `custom-content` folder of the bucket defined by the `DevPortalSiteS3BucketName` parameter in the sam deploy command (default value "custom-prefix-dev-portal-static-assets"). 
 
 > By default, on upload to the S3 bucket, the permissions are restricted. Make sure that "Everyone" has Read permissions to the files in the S3 bucket otherwise you might see some components not displaying properly. 
