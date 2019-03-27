@@ -1,6 +1,4 @@
-## Components
-
-![Alt text](/images/highLevelDiagram.png?raw=true)
+![Alt text](https://github.com/awslabs/aws-api-gateway-developer-portal/blob/master/images/highLevelDiagram.png?raw=true)
 
 ### SAM Stack (template.yaml)
 
