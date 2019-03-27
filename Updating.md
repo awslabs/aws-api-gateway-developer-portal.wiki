@@ -1,5 +1,5 @@
 ## v2.3.3 -> v3.0.0
-Upgrading from v2 to v3 should be a minimally invasive process. To upgrade:
+Updating from v2 to v3 should be a minimally invasive process. To upgrade:
 >In the command below, replace your-lambda-artifacts-bucket-name with the name of a bucket that you manage and that already exists. Then, run:
 - `sam package --template-file ./cloudformation/template.yaml --output-template-file ./cloudformation/packaged.yaml --s3-bucket your-lambda-artifacts-bucket-name`
 >In the command below, replace your-lambda-artifacts-bucket-name with the name of  a bucket that you manage and that exists. Replace custom-prefix in the command below with some prefix that is globally unique, like your org name or username. Verify that your stack is named "dev-portal", or replace "dev-portal" with the name of your stack. Then, run:
