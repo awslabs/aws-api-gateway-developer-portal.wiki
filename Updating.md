@@ -82,7 +82,7 @@ Updating from v3 to v4 is a bit involved, as a number of major internal changes 
     >
     > Also, do ***NOT*** delete your deployment bucket or the bucket you created in step 1 - those are essential.
 
-1. Reinstall the stack per [here](https://github.com/awslabs/aws-api-gateway-developer-portal/blob/create-migrator/README.md), using the variables you wrote down in the previous step, and wait for deployment to complete.
+1. Reinstall the stack as explained [here](https://github.com/awslabs/aws-api-gateway-developer-portal/blob/create-migrator/README.md#deploy), using the variables you wrote down in the previous step, and wait for deployment to complete.
 
 1. Run the following command, where `STACK_NAME` is the name of your new stack (usually the same as in step 5). It will print out a quoted value, and the value without quotes is the `IMPORTER_LAMBDA` you'll need in the next step.
 
